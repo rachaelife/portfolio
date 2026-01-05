@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "Ojo Rachael Ifeoluwa - Portfolio",
-  description: "Full Stack Developer & UI/UX Enthusiast",
+  description: "Frontend  Developer",
     generator: 'v0.dev'
 }
 

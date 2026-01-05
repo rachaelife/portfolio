@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import { motion, useScroll } from "framer-motion"
-import { Github, Linkedin, Mail, Download, ExternalLink, Menu, X } from "lucide-react"
+import { Github, Linkedin, Mail, Download, ExternalLink, Menu, X, Twitter } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { ThemeProvider } from "@/components/theme-provider"
@@ -45,28 +45,28 @@ function PortfolioContent() {
 
   const projects = [
     {
-      title: "E-Commerce Platform",
+      title: "Restaurant Website",
       description:
-        "A full-stack e-commerce solution built with React, Node.js, and MongoDB. Features include user authentication, payment integration, and admin dashboard.",
-      tech: ["React", "Node.js", "MongoDB", "Stripe"],
+        "A responsive website for a restaurant featuring menu display and reservation capabilities.",
+      tech: ["React", "Tailwind CSS", "Framer Motion"],
       github: "#",
-      live: "#",
+      live: "https://food-web-amber.vercel.app",
     },
     {
-      title: "Task Management App",
+      title: "Car Lot Website",
       description:
-        "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
-      tech: ["React", "TypeScript", "Firebase", "Tailwind CSS"],
+        "An online showcase for a car dealership allowing users to browse available vehicle inventory.",
+      tech: ["React", "Next.js", "Tailwind CSS"],
       github: "#",
-      live: "#",
+      live: "https://ecomog-lot.vercel.app",
     },
     {
-      title: "Weather Dashboard",
+      title: "Tech Institute Website",
       description:
-        "A responsive weather dashboard that displays current weather conditions and forecasts for multiple cities with beautiful data visualizations.",
-      tech: ["React", "Chart.js", "OpenWeather API", "CSS3"],
+        "A tech educational platform providing information about courses, admissions, and campus life.",
+      tech: ["React", "TypeScript", "Tailwind CSS"],
       github: "#",
-      live: "#",
+      live: "https://codeverse-iota-six.vercel.app",
     },
   ]
 
@@ -105,7 +105,7 @@ function PortfolioContent() {
     // Title
     doc.setFontSize(14)
     doc.setFont("helvetica", "normal")
-    doc.text("Full Stack Developer & UI/UX Enthusiast", 20, 30)
+    doc.text("Full Stack Developer ", 20, 30)
 
     // Contact Info
     doc.setFontSize(10)
@@ -134,7 +134,7 @@ function PortfolioContent() {
     doc.setFont("helvetica", "normal")
 
     const summary =
-      "Passionate full-stack developer with 5+ years of experience creating beautiful, functional, and user-centered digital experiences. Expertise in modern web technologies with a perfect blend of technical skills and creative vision. Proven track record of transforming complex problems into elegant solutions."
+      "Passionate full-stack developer with 1 year of experience creating beautiful, functional, and user-centered digital experiences. Expertise in modern web technologies with a perfect blend of technical skills and creative vision. Proven track record of transforming complex problems into elegant solutions."
     yPosition = addWrappedText(summary, 20, yPosition, 170, 4)
 
     yPosition += 8
@@ -160,13 +160,13 @@ function PortfolioContent() {
     doc.setFont("helvetica", "bold")
     doc.text("Backend Development:", 20, yPosition)
     doc.setFont("helvetica", "normal")
-    doc.text("Node.js, Express.js, Python, MongoDB, PostgreSQL, Firebase, RESTful APIs", 25, yPosition + 4)
+    doc.text("Node.js, Express.js, MongoDB, PostgreSQL, RESTful APIs", 25, yPosition + 4)
 
     yPosition += 12
     doc.setFont("helvetica", "bold")
     doc.text("Tools & Technologies:", 20, yPosition)
     doc.setFont("helvetica", "normal")
-    doc.text("Git, GitHub, Docker, AWS, Figma, Vercel, Linux/Unix", 25, yPosition + 4)
+    doc.text("Git, GitHub, Figma, Vercel", 25, yPosition + 4)
 
     yPosition += 15
 
@@ -183,14 +183,14 @@ function PortfolioContent() {
     // Experience 1
     doc.setFontSize(12)
     doc.setFont("helvetica", "bold")
-    doc.text("Senior Frontend Developer", 20, yPosition)
+    doc.text("Frontend Developer (ReactJS)", 20, yPosition)
     doc.setFont("helvetica", "normal")
-    doc.text("Tech Solutions Inc. | 2022 - Present", 120, yPosition)
+    doc.text("FEMTECH IT Company | 2025 - Present", 120, yPosition)
 
     yPosition += 6
     doc.setFontSize(10)
     const exp1 =
-      "• Leading frontend development for enterprise applications serving 10,000+ users\n• Mentoring junior developers and implementing modern React patterns with TypeScript\n• Improved application performance by 40% through code optimization\n• Collaborated with cross-functional teams to deliver high-quality software solutions"
+      "• Developed responsive, mobile-first web applications using ReactJS\n• Integrated RESTful APIs and collaborated with backend developers\n• Optimized application performance, improving load times and user experience\n• Participated in Agile development processes including sprint planning and reviews\n• Performed testing and debugging to ensure application stability"
     yPosition = addWrappedText(exp1, 25, yPosition, 165, 4)
 
     yPosition += 8
@@ -198,14 +198,14 @@ function PortfolioContent() {
     // Experience 2
     doc.setFontSize(12)
     doc.setFont("helvetica", "bold")
-    doc.text("Full Stack Developer", 20, yPosition)
+    doc.text("Frontend DevOps Intern", 20, yPosition)
     doc.setFont("helvetica", "normal")
-    doc.text("Digital Agency | 2020 - 2022", 120, yPosition)
+    doc.text("HNG Internship | 2025", 120, yPosition)
 
     yPosition += 6
     doc.setFontSize(10)
     const exp2 =
-      "• Developed and maintained 15+ client projects using React, Node.js, and databases\n• Collaborated with design teams to create pixel-perfect implementations\n• Built scalable web applications with modern architecture patterns\n• Integrated third-party APIs and payment gateways"
+      "• Built and maintained frontend features using ReactJS within a distributed remote team\n• Utilized Git and GitHub for version control and collaborative development\n• Implemented basic CI/CD workflows using GitHub Actions for automated builds and deployments\n• Assisted with deployment processes and environment configuration"
     yPosition = addWrappedText(exp2, 25, yPosition, 165, 4)
 
     yPosition += 8
@@ -213,14 +213,14 @@ function PortfolioContent() {
     // Experience 3
     doc.setFontSize(12)
     doc.setFont("helvetica", "bold")
-    doc.text("Frontend Developer", 20, yPosition)
+    doc.text("Assistant Tutor", 20, yPosition)
     doc.setFont("helvetica", "normal")
-    doc.text("StartUp Hub | 2019 - 2020", 120, yPosition)
+    doc.text("Codeverse Hub | 2023 - 2025", 120, yPosition)
 
     yPosition += 6
     doc.setFontSize(10)
     const exp3 =
-      "• Built responsive web applications using modern JavaScript frameworks\n• Contributed to the company's design system and component library\n• Gained experience in agile development and user-centered design"
+      "• Assisted in teaching web development concepts to students\n• Provided mentorship and guidance on coding projects\n• Helped organize and facilitate coding workshops and events"
     yPosition = addWrappedText(exp3, 25, yPosition, 165, 4)
 
     // Check if we need a new page
@@ -244,12 +244,12 @@ function PortfolioContent() {
     // Project 1
     doc.setFontSize(11)
     doc.setFont("helvetica", "bold")
-    doc.text("E-Commerce Platform", 20, yPosition)
+    doc.text("Restaurant Website", 20, yPosition)
     yPosition += 5
     doc.setFontSize(10)
     doc.setFont("helvetica", "normal")
     const proj1 =
-      "Full-stack e-commerce solution with user authentication and payment integration. Built with React, Node.js, MongoDB, and Stripe. Features include admin dashboard, inventory management, and order tracking."
+      "A responsive website for a restaurant featuring menu display and reservation capabilities. Built with React, Tailwind CSS, and Framer Motion."
     yPosition = addWrappedText(proj1, 25, yPosition, 165, 4)
 
     yPosition += 6
@@ -257,12 +257,12 @@ function PortfolioContent() {
     // Project 2
     doc.setFontSize(11)
     doc.setFont("helvetica", "bold")
-    doc.text("Task Management Application", 20, yPosition)
+    doc.text("Car Lot Website", 20, yPosition)
     yPosition += 5
     doc.setFontSize(10)
     doc.setFont("helvetica", "normal")
     const proj2 =
-      "Collaborative task management app with real-time updates. Built with React, TypeScript, Firebase, and Tailwind CSS. Features drag-and-drop functionality and team collaboration."
+      "An online showcase for a car dealership allowing users to browse available vehicle inventory. Built with React, Next.js, and Tailwind CSS."
     yPosition = addWrappedText(proj2, 25, yPosition, 165, 4)
 
     yPosition += 6
@@ -270,21 +270,59 @@ function PortfolioContent() {
     // Project 3
     doc.setFontSize(11)
     doc.setFont("helvetica", "bold")
-    doc.text("Weather Dashboard", 20, yPosition)
+    doc.text("Tech Institute Website", 20, yPosition)
     yPosition += 5
     doc.setFontSize(10)
     doc.setFont("helvetica", "normal")
     const proj3 =
-      "Responsive weather application with data visualizations. Built with React, Chart.js, and OpenWeather API. Features multi-city forecasts and interactive charts."
+      "An educational platform providing information about courses, admissions, and campus life. Built with React, TypeScript, and Tailwind CSS."
     yPosition = addWrappedText(proj3, 25, yPosition, 165, 4)
+
+    yPosition += 6
+
+    // Project 4
+    doc.setFontSize(11)
+    doc.setFont("helvetica", "bold")
+    doc.text("Cooperative Society Web Application", 20, yPosition)
+    yPosition += 5
+    doc.setFontSize(10)
+    doc.setFont("helvetica", "normal")
+    const proj4 =
+      "Built a full-stack system for managing savings, loans, and attendance. Implemented secure CRUD operations and dynamic UI components. Tech: ReactJS, Node.js, MySQL."
+    yPosition = addWrappedText(proj4, 25, yPosition, 165, 4)
+
+    yPosition += 6
+
+    // Project 5
+    doc.setFontSize(11)
+    doc.setFont("helvetica", "bold")
+    doc.text("Church Website", 20, yPosition)
+    yPosition += 5
+    doc.setFontSize(10)
+    doc.setFont("helvetica", "normal")
+    const proj5 = "Developed a responsive website with a modern user interface. Tech: ReactJS, Tailwind CSS."
+    yPosition = addWrappedText(proj5, 25, yPosition, 165, 4)
+
+    yPosition += 6
+
+    // Project 6
+    doc.setFontSize(11)
+    doc.setFont("helvetica", "bold")
+    doc.text("Facebook Clone", 20, yPosition)
+    yPosition += 5
+    doc.setFontSize(10)
+    doc.setFont("helvetica", "normal")
+    const proj6 =
+      "Designed a simplified Facebook-style UI including authentication layout. Tech: HTML, CSS."
+    yPosition = addWrappedText(proj6, 25, yPosition, 165, 4)
 
     yPosition += 15
 
-    // Education & Achievements
+    // Certifications
     doc.setFontSize(14)
     doc.setFont("helvetica", "bold")
     doc.setTextColor(primaryColor[0], primaryColor[1], primaryColor[2])
-    doc.text("EDUCATION & ACHIEVEMENTS", 20, yPosition)
+    doc.text("CERTIFICATIONS", 20, yPosition)
     doc.line(20, yPosition + 2, 190, yPosition + 2)
 
     yPosition += 10
@@ -292,9 +330,77 @@ function PortfolioContent() {
     doc.setFontSize(10)
     doc.setFont("helvetica", "normal")
 
-    const education =
-      "• Bachelor's Degree in Computer Science\n• AWS Certified Developer Associate\n• 50+ successful projects completed\n• 99% client satisfaction rate\n• Contributed to open-source projects with 1000+ GitHub stars\n• Mentored 10+ junior developers"
-    yPosition = addWrappedText(education, 25, yPosition, 165, 4)
+    const certifications = [
+      "Web Design & Application Development - FEMTECH",
+      "JavaScript Algorithms & Data Structures - freeCodeCamp",
+      "Responsive Web Design - freeCodeCamp",
+    ]
+
+    certifications.forEach((cert) => {
+      doc.text(`• ${cert}`, 25, yPosition)
+      yPosition += 6
+    })
+
+    yPosition += 8
+
+    // Soft Skills
+    doc.setFontSize(14)
+    doc.setFont("helvetica", "bold")
+    doc.setTextColor(primaryColor[0], primaryColor[1], primaryColor[2])
+    doc.text("SOFT SKILLS", 20, yPosition)
+    doc.line(20, yPosition + 2, 190, yPosition + 2)
+
+    yPosition += 10
+    doc.setTextColor(0, 0, 0)
+    doc.setFontSize(10)
+    doc.setFont("helvetica", "normal")
+    doc.text(
+      "Problem Solving, Team Collaboration, Communication, Time Management, Continuous Learning",
+      25,
+      yPosition,
+    )
+
+    yPosition += 15
+
+    // Education
+    doc.setFontSize(14)
+    doc.setFont("helvetica", "bold")
+    doc.setTextColor(primaryColor[0], primaryColor[1], primaryColor[2])
+    doc.text("EDUCATION", 20, yPosition)
+    doc.line(20, yPosition + 2, 190, yPosition + 2)
+
+    yPosition += 10
+    doc.setTextColor(0, 0, 0)
+
+    const educationItems = [
+      {
+        school: "Kwara State University, Malete",
+        degree: "Bachelor of Science (B.Sc.) in Computer Science",
+        year: "2023 - 2025",
+      },
+      {
+        school: "Kwara State Polytechnic, Ilorin",
+        degree: "Higher National Diploma (HND) in Electrical/Electronics Engineering",
+        year: "2019 - 2021",
+      },
+      {
+        school: "Kwara State Polytechnic, Ilorin",
+        degree: "Ordinary National Diploma (OND) in Electrical/Electronics Engineering",
+        year: "2015 - 2017",
+      },
+    ]
+
+    educationItems.forEach((item) => {
+      doc.setFontSize(11)
+      doc.setFont("helvetica", "bold")
+      doc.text(item.school, 20, yPosition)
+      doc.text(item.year, 170, yPosition)
+      yPosition += 5
+      doc.setFontSize(10)
+      doc.setFont("helvetica", "normal")
+      doc.text(item.degree, 20, yPosition)
+      yPosition += 10
+    })
 
     // Footer
     doc.setFontSize(8)
@@ -503,7 +609,7 @@ function PortfolioContent() {
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 font-medium">
-              Full Stack Developer & UI/UX Enthusiast
+              Full Stack Developer
             </p>
             <p className="text-lg text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed">
               I create beautiful, functional, and user-centered digital experiences. Passionate about turning ideas into
@@ -539,22 +645,22 @@ function PortfolioContent() {
             className="flex justify-center space-x-6 mt-12"
           >
             <a
-              href="#"
+              href="https://www.tiktok.com/@richgirl84_96?_r=1&_t=ZS-92oPb3xOU0v"
               className="text-muted-foreground hover:text-primary transition-colors p-2 rounded-full bg-background/20 backdrop-blur-sm hover:bg-background/40"
             >
               <Github className="w-6 h-6" />
             </a>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/rachael-ojo-b5446022b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
               className="text-muted-foreground hover:text-primary transition-colors p-2 rounded-full bg-background/20 backdrop-blur-sm hover:bg-background/40"
             >
               <Linkedin className="w-6 h-6" />
             </a>
             <a
-              href="#"
+              href="https://x.com/ultratech_IFE"
               className="text-muted-foreground hover:text-primary transition-colors p-2 rounded-full bg-background/20 backdrop-blur-sm hover:bg-background/40"
             >
-              <Mail className="w-6 h-6" />
+              <Twitter className="w-6 h-6" />
             </a>
           </motion.div>
         </div>
@@ -600,11 +706,11 @@ function PortfolioContent() {
                   <div className="space-y-3">
                     <div className="flex items-center text-sm">
                       <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                      <span>5+ Years Experience</span>
+                      <span>1+ Year Experience</span>
                     </div>
                     <div className="flex items-center text-sm">
                       <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                      <span>50+ Projects Completed</span>
+                      <span>6 Projects Completed</span>
                     </div>
                     <div className="flex items-center text-sm">
                       <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
@@ -674,7 +780,7 @@ function PortfolioContent() {
                     <div>
                       <h4 className="font-medium mb-3 text-primary">Tools & Others</h4>
                       <div className="flex flex-wrap gap-2">
-                        {["Git", "Docker", "AWS", "Figma", "Vercel", "Linux"].map((skill, index) => (
+                        {["Git", "AWS", "Figma", "Vercel"].map((skill, index) => (
                           <motion.span
                             key={skill}
                             initial={{ opacity: 0, scale: 0.8 }}
@@ -711,27 +817,27 @@ function PortfolioContent() {
                 <div className="space-y-12">
                   {[
                     {
-                      year: "2022 - Present",
-                      title: "Senior Frontend Developer",
-                      company: "Tech Solutions Inc.",
+                      year: "2025 - Present",
+                      title: "Frontend Developer (ReactJS)",
+                      company: "FEMTECH IT Company",
                       description:
-                        "Leading frontend development for enterprise applications, mentoring junior developers, and implementing modern React patterns with TypeScript.",
+                        "Developed responsive, mobile-first web applications using ReactJS. Integrated RESTful APIs and collaborated with backend developers to optimize application performance.",
                       side: "left",
                     },
                     {
-                      year: "2020 - 2022",
-                      title: "Full Stack Developer",
-                      company: "Digital Agency",
+                      year: "2025",
+                      title: "Frontend DevOps Intern",
+                      company: "HNG Internship",
                       description:
-                        "Developed and maintained multiple client projects using React, Node.js, and various databases. Collaborated with design teams to create pixel-perfect implementations.",
+                        "Built and maintained frontend features using ReactJS within a distributed remote team. Utilized Git, GitHub, and GitHub Actions for CI/CD workflows.",
                       side: "right",
                     },
                     {
-                      year: "2019 - 2020",
-                      title: "Frontend Developer",
-                      company: "StartUp Hub",
+                      year: "2023 - 2025",
+                      title: "Assistant Tutor",
+                      company: "Codeverse Hub",
                       description:
-                        "Built responsive web applications and contributed to the company's design system. Gained experience in agile development and user-centered design.",
+                        "Assisted in teaching web development concepts to students and provided mentorship on coding projects.",
                       side: "left",
                     },
                   ].map((exp, index) => (
